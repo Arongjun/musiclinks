@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>阿荣音乐链接解析工具</title>
+    <link rel="stylesheet" href="/css/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>音乐链接解析工具</h1>
+      <div class="note" style="font-size: 14px;">
+        <p>本站用于解析QQ音乐及网易云音乐APP端的分享链接，解析后的链接本质为网页端歌曲链接，其可直接用于含MetingAPI项目读取识别。-By Arong</p>
+      </div>
+      <div class="input-container">
+          <textarea id="link-input" placeholder="请粘贴音乐分享链接或包含链接的文本..."></textarea>
+          <button id="parse-button">解析链接</button>
+        </div>
+      <div id="result-container" class="result-container">
+        <div id="error-message" class="error-message hidden">
+          <!-- 错误信息将在这里显示 -->
+        </div>
+        <div id="success-message" class="success-message hidden">
+          <p>网页端歌曲链接：</p>
+          <a id="web-link" href="#" target="_blank"></a>
+          <button id="copy-button" class="copy-button">复制链接</button>
+        </div>
+      </div>
+    </div>
+    <script src="/js/main.js"></script>
+  </body>
+</html>

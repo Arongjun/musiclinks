@@ -1,0 +1,22 @@
+{
+  "version": "1",
+  "rules": [
+    {
+      "name": "链接解析API",
+      "priority": 1,
+      "match": {
+        "path": {
+          "operator": "equals",
+          "value": "/api/parse"
+        }
+      },
+      "action": {
+        "type": "function",
+        "function": {
+          "name": "parse",
+          "source": "edge-functions/api/parse.js"
+        }
+      }
+    }
+  ]
+}
